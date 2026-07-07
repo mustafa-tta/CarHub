@@ -1,0 +1,182 @@
+<!-- =============================================
+     index.html - الصفحة الرئيسية
+     ============================================= -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>كرين مدني - سيارات مستعملة بجودة عالية</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+
+  <!-- شريط التنقل -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <div class="logo-icon">🚘</div>
+      كرين <span>مدني</span>
+    </div>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" class="active">الرئيسية</a>
+      <a href="cars.html">السيارات</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">تواصل</a>
+      <a href="auth.html" class="nav-cta">دخول / تسجيل</a>
+    </div>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- شريط العروض -->
+  <div class="promo-banner">🎉 خصم 10% على أول عملية شراء – لفترة محدودة</div>
+
+  <!-- البانر الرئيسي -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">🏆 الثقة في كل سيارة</div>
+      <h1>
+        أفضل سيارات <br />
+        <span class="highlight">مستعملة بجودة فائقة</span>
+      </h1>
+      <p>
+        نقدم لك تشكيلة مختارة من السيارات المفحوصة والموثوقة بأفضل الأسعار.
+        اختر سيارتك القادمة بكل ثقة.
+      </p>
+      <div class="hero-buttons">
+        <a href="cars.html" class="btn btn-primary">🔍 استكشف السيارات</a>
+        <a href="about.html" class="btn btn-secondary">تعرف علينا</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num" data-count="500" data-suffix="+">0</span>
+          <span class="stat-label">سيارة مباعة</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num" data-count="98" data-suffix="%">0</span>
+          <span class="stat-label">رضا العملاء</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num" data-count="120" data-suffix="+">0</span>
+          <span class="stat-label">نموذج سيارة</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- شريط السيارات المميزة المتحرك -->
+  <div class="featured-cars-strip">
+    <div class="strip-track">
+      <span class="strip-item"><span>🚗</span> تويوتا كامري 2022</span>
+      <span class="strip-item"><span>🚙</span> هيونداي توسان 2023</span>
+      <span class="strip-item"><span>🛻</span> نيسان باترول 2021</span>
+      <span class="strip-item"><span>🏎️</span> مرسيدس E200 2022</span>
+      <span class="strip-item"><span>🚘</span> هوندا سيفيك 2023</span>
+      <span class="strip-item"><span>🚗</span> تويوتا كامري 2022</span>
+      <span class="strip-item"><span>🚙</span> هيونداي توسان 2023</span>
+      <span class="strip-item"><span>🛻</span> نيسان باترول 2021</span>
+      <span class="strip-item"><span>🏎️</span> مرسيدس E200 2022</span>
+      <span class="strip-item"><span>🚘</span> هوندا سيفيك 2023</span>
+    </div>
+  </div>
+
+  <!-- السيارات المميزة -->
+  <section class="section section-white">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">⭐ اختيارنا</span>
+        <h2 class="section-title">سيارات مميزة</h2>
+        <p class="section-sub">أفضل السيارات المتاحة حالياً بجودة استثنائية</p>
+      </div>
+      <div class="cars-grid" id="featured-cars"></div>
+      <div style="text-align:center;margin-top:40px;">
+        <a href="cars.html" class="btn btn-orange">عرض جميع السيارات ←</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- لماذا نحن -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">💎 لماذا تختارنا</span>
+        <h2 class="section-title">مزايا لا تقبل المنافسة</h2>
+        <p class="section-sub">نقدم لك تجربة شراء سلسة وآمنة</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <span class="feature-icon">🔍</span>
+          <h3 class="feature-title">فحص دقيق</h3>
+          <p class="feature-text">كل سيارة تخضع لفحص ميكانيكي شامل من قبل خبراء معتمدين.</p>
+        </div>
+        <div class="feature-card reveal">
+          <span class="feature-icon">🤝</span>
+          <h3 class="feature-title">ضمان الثقة</h3>
+          <p class="feature-text">نقدم ضماناً على حالة السيارة وخلوها من الحوادث الجسيمة.</p>
+        </div>
+        <div class="feature-card reveal">
+          <span class="feature-icon">💰</span>
+          <h3 class="feature-title">أسعار تنافسية</h3>
+          <p class="feature-text">نضمن لك أفضل سعر في السوق مع إمكانية التفاوض.</p>
+        </div>
+        <div class="feature-card reveal">
+          <span class="feature-icon">📞</span>
+          <h3 class="feature-title">دعم مستمر</h3>
+          <p class="feature-text">فريقنا متاح لمساعدتك قبل وبعد الشراء على مدار الساعة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- الفوتر -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="font-size:1.6rem;font-weight:900;color:white;">كرين <span style="color:var(--cyan);">مدني</span></div>
+        <p>منصتك الموثوقة لشراء وبيع السيارات المستعملة بجودة عالية وشفافية كاملة.</p>
+        <div class="social-icons">
+          <span class="social-icon">📱</span>
+          <span class="social-icon">🐦</span>
+          <span class="social-icon">📸</span>
+          <span class="social-icon">▶️</span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>روابط سريعة</h4>
+        <div class="footer-links">
+          <a href="index.html">الرئيسية</a>
+          <a href="cars.html">السيارات</a>
+          <a href="about.html">من نحن</a>
+          <a href="contact.html">تواصل</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>خدمات</h4>
+        <div class="footer-links">
+          <a href="#">فحص السيارات</a>
+          <a href="#">تمويل</a>
+          <a href="#">تأمين</a>
+          <a href="#">شحن السيارات</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>معلومات</h4>
+        <div class="footer-links">
+          <a href="#">سياسة الخصوصية</a>
+          <a href="#">الشروط والأحكام</a>
+          <a href="#">الأسئلة الشائعة</a>
+          <a href="#">المدونة</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 كرين مدني. جميع الحقوق محفوظة.</span>
+      <span>🇸🇦 المملكة العربية السعودية</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

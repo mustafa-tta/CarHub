@@ -1,0 +1,158 @@
+<!-- =============================================
+     contact.html - صفحة التواصل
+     ============================================= -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تواصل معنا – كرين مدني</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- شريط التنقل -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <div class="logo-icon">🚘</div>
+      كرين <span>مدني</span>
+    </div>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">الرئيسية</a>
+      <a href="cars.html">السيارات</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html" class="active">تواصل</a>
+      <a href="auth.html" class="nav-cta">دخول / تسجيل</a>
+    </div>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- هيرو -->
+  <div class="page-hero">
+    <h1>📞 تواصل معنا</h1>
+    <p>نحن هنا للإجابة عن كل استفساراتك، تواصل معنا الآن</p>
+  </div>
+
+  <section class="section section-light">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- معلومات التواصل -->
+        <div class="contact-info">
+          <div class="contact-info-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <div class="contact-info-title">العنوان</div>
+              <div class="contact-info-val">الرياض، حي العليا، برج المجد</div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon">📱</div>
+            <div>
+              <div class="contact-info-title">الجوال</div>
+              <div class="contact-info-val">+966 55 123 4567</div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon">📧</div>
+            <div>
+              <div class="contact-info-title">البريد الإلكتروني</div>
+              <div class="contact-info-val">info@crane-civil.com</div>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <div class="contact-info-title">ساعات العمل</div>
+              <div class="contact-info-val">السبت – الخميس: 9 ص – 10 م</div>
+            </div>
+          </div>
+          <div style="margin-top:16px;">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3624.132307471747!2d46.68296707554069!3d24.713448452527436!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2f03875f9a8c6f%3A0x6d5f2f7f9f8f9f8f!2sAl%20Olaya%2C%20Riyadh%20Saudi%20Arabia!5e0!3m2!1sen!2s!4v1234567890" width="100%" height="200" style="border:0;border-radius:var(--radius);" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+
+        <!-- نموذج التواصل -->
+        <div class="contact-form-card" id="contact-form">
+          <h3>أرسل لنا رسالة</h3>
+          <div class="form-group">
+            <label>الاسم</label>
+            <input type="text" id="contact-name" placeholder="اسمك الكامل" required />
+          </div>
+          <div class="form-group">
+            <label>البريد الإلكتروني</label>
+            <input type="email" id="contact-email" placeholder="example@domain.com" required />
+          </div>
+          <div class="form-group">
+            <label>رقم الجوال</label>
+            <input type="tel" id="contact-phone" placeholder="05XXXXXXXX" />
+          </div>
+          <div class="form-group">
+            <label>الموضوع</label>
+            <select id="contact-subject">
+              <option>استفسار عام</option>
+              <option>طلب شراء سيارة</option>
+              <option>بيع سيارة</option>
+              <option>شكوى أو اقتراح</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>الرسالة</label>
+            <textarea id="contact-message" rows="4" placeholder="اكتب رسالتك هنا..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;" id="submit-btn">📤 إرسال الرسالة</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- الفوتر -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="font-size:1.6rem;font-weight:900;color:white;">كرين <span style="color:var(--cyan);">مدني</span></div>
+        <p>منصتك الموثوقة لشراء وبيع السيارات المستعملة بجودة عالية وشفافية كاملة.</p>
+        <div class="social-icons">
+          <span class="social-icon">📱</span>
+          <span class="social-icon">🐦</span>
+          <span class="social-icon">📸</span>
+          <span class="social-icon">▶️</span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>روابط سريعة</h4>
+        <div class="footer-links">
+          <a href="index.html">الرئيسية</a>
+          <a href="cars.html">السيارات</a>
+          <a href="about.html">من نحن</a>
+          <a href="contact.html">تواصل</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>خدمات</h4>
+        <div class="footer-links">
+          <a href="#">فحص السيارات</a>
+          <a href="#">تمويل</a>
+          <a href="#">تأمين</a>
+          <a href="#">شحن السيارات</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>معلومات</h4>
+        <div class="footer-links">
+          <a href="#">سياسة الخصوصية</a>
+          <a href="#">الشروط والأحكام</a>
+          <a href="#">الأسئلة الشائعة</a>
+          <a href="#">المدونة</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 كرين مدني. جميع الحقوق محفوظة.</span>
+      <span>🇸🇦 المملكة العربية السعودية</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

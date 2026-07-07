@@ -1,0 +1,166 @@
+<!-- =============================================
+     cars.html - صفحة قائمة السيارات
+     ============================================= -->
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>السيارات – كرين مدني</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- شريط التنقل (نفسه) -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <div class="logo-icon">🚘</div>
+      كرين <span>مدني</span>
+    </div>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">الرئيسية</a>
+      <a href="cars.html" class="active">السيارات</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">تواصل</a>
+      <a href="auth.html" class="nav-cta">دخول / تسجيل</a>
+    </div>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- هيرو الصفحة -->
+  <div class="page-hero">
+    <h1>🚗 جميع السيارات</h1>
+    <p>تصفح مجموعتنا المتنوعة واختر سيارتك المثالية</p>
+  </div>
+
+  <!-- محتوى السيارات -->
+  <section class="section section-light" style="padding-top:30px;">
+    <div class="container">
+      <!-- شريط الفلترة -->
+      <div class="filters-bar" id="filters-bar">
+        <div class="filter-group">
+          <label>الماركة</label>
+          <select id="filter-make">
+            <option value="">الكل</option>
+            <option value="تويوتا">تويوتا</option>
+            <option value="هيونداي">هيونداي</option>
+            <option value="نيسان">نيسان</option>
+            <option value="مرسيدس">مرسيدس</option>
+            <option value="هوندا">هوندا</option>
+            <option value="كيا">كيا</option>
+            <option value="BMW">BMW</option>
+            <option value="لكزس">لكزس</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>المدينة</label>
+          <select id="filter-city">
+            <option value="">الكل</option>
+            <option value="الرياض">الرياض</option>
+            <option value="جدة">جدة</option>
+            <option value="الدمام">الدمام</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>الوقود</label>
+          <select id="filter-fuel">
+            <option value="">الكل</option>
+            <option value="بنزين">بنزين</option>
+            <option value="هايبرد">هايبرد</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>سنة (من)</label>
+          <select id="filter-year">
+            <option value="">الكل</option>
+            <option value="2023">2023</option>
+            <option value="2022">2022</option>
+            <option value="2021">2021</option>
+            <option value="2020">2020</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>السعر (حتى)</label>
+          <select id="filter-price">
+            <option value="">الكل</option>
+            <option value="50000">50,000</option>
+            <option value="100000">100,000</option>
+            <option value="150000">150,000</option>
+            <option value="200000">200,000</option>
+            <option value="300000">300,000</option>
+          </select>
+        </div>
+        <div class="filter-group" style="flex:2;">
+          <label>بحث</label>
+          <input type="text" id="search-input" placeholder="ابحث عن سيارة..." />
+        </div>
+      </div>
+
+      <!-- شريط الترتيب -->
+      <div class="sort-bar">
+        <div class="results-count" id="results-count"></div>
+        <div class="sort-options">
+          <button class="sort-btn active" data-sort="default" onclick="sortCars('default')">الافتراضي</button>
+          <button class="sort-btn" data-sort="price-asc" onclick="sortCars('price-asc')">السعر: من الأقل</button>
+          <button class="sort-btn" data-sort="price-desc" onclick="sortCars('price-desc')">السعر: من الأعلى</button>
+          <button class="sort-btn" data-sort="year-desc" onclick="sortCars('year-desc')">الأحدث</button>
+          <button class="sort-btn" data-sort="km-asc" onclick="sortCars('km-asc')">أقل كيلومترات</button>
+        </div>
+      </div>
+
+      <!-- شبكة السيارات -->
+      <div class="cars-grid" id="cars-grid"></div>
+    </div>
+  </section>
+
+  <!-- الفوتر (نفسه) -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="font-size:1.6rem;font-weight:900;color:white;">كرين <span style="color:var(--cyan);">مدني</span></div>
+        <p>منصتك الموثوقة لشراء وبيع السيارات المستعملة بجودة عالية وشفافية كاملة.</p>
+        <div class="social-icons">
+          <span class="social-icon">📱</span>
+          <span class="social-icon">🐦</span>
+          <span class="social-icon">📸</span>
+          <span class="social-icon">▶️</span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>روابط سريعة</h4>
+        <div class="footer-links">
+          <a href="index.html">الرئيسية</a>
+          <a href="cars.html">السيارات</a>
+          <a href="about.html">من نحن</a>
+          <a href="contact.html">تواصل</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>خدمات</h4>
+        <div class="footer-links">
+          <a href="#">فحص السيارات</a>
+          <a href="#">تمويل</a>
+          <a href="#">تأمين</a>
+          <a href="#">شحن السيارات</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>معلومات</h4>
+        <div class="footer-links">
+          <a href="#">سياسة الخصوصية</a>
+          <a href="#">الشروط والأحكام</a>
+          <a href="#">الأسئلة الشائعة</a>
+          <a href="#">المدونة</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 كرين مدني. جميع الحقوق محفوظة.</span>
+      <span>🇸🇦 المملكة العربية السعودية</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
